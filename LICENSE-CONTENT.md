@@ -31,7 +31,7 @@
 
 如需商业使用这些内容，请先联系作者取得书面许可：
 
-- [提 Issue](https://github.com/BUZAI946/medicare/issues/new)
+- [提 Issue](https://github.com/BUZAI946/medicare-mis/issues/new)
 - QQ：3214270981
 
 ## 官方许可文本
