@@ -1,5 +1,10 @@
 # MediCare 智慧医疗门诊管理系统
 
+<p align="center">
+  <img src="banner.png" alt="MediCare 智慧门诊管理系统" width="100%">
+</p>
+
+
 基于 **Spring Boot + Vue 3** 的 Web 版智慧医疗门诊管理系统。
 
 ## ⚠️ 下载前必读
