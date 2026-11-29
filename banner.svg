@@ -53,8 +53,10 @@
 <rect x="60" y="196" width="80" height="4" fill="#35C5A0"/>
 <text x="60" y="252" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="22" fill="#ACCBD3">智慧医疗门诊管理系统（Web 版）</text>
 <text x="60" y="288" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="16" fill="#7A98A3">挂号 · 病历 · 处方 · 收费 · 药库，一套跑通完整门诊流程</text>
-<text x="60" y="340" font-family="Consolas,'Cascadia Mono',monospace" font-size="13" fill="#4F6B76">GH  github.com/BUZAI946/medicare-mis</text>
-<text x="60" y="362" font-family="Consolas,'Cascadia Mono',monospace" font-size="13" fill="#4F6B76">GC  gitcode.com/SUXI946/medicare-mis</text>
+<text x="60" y="340" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="13" fill="#84A8B4">国内镜像</text>
+<text x="122" y="340" font-family="Consolas,'Cascadia Mono',monospace" font-size="13" fill="#4F6B76">gitcode.com/SUXI946/medicare-mis</text>
+<text x="60" y="362" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="13" fill="#84A8B4">国际镜像</text>
+<text x="122" y="362" font-family="Consolas,'Cascadia Mono',monospace" font-size="13" fill="#4F6B76">github.com/BUZAI946/medicare-mis</text>
 <text x="700" y="80" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="13" letter-spacing="1.6" fill="#7A98A3">Spring Boot + Vue 3 · 前后端分离</text>
 <rect x="700" y="104" width="252" height="42" rx="6" fill="#0F2029" stroke="rgba(255,255,255,0.16)"/>
 <circle cx="718" cy="125" r="3.5" fill="#35C5A0"/>
